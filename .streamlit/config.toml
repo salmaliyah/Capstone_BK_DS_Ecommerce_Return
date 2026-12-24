@@ -1,0 +1,15 @@
+[theme]
+base="light"
+primaryColor="#132C5C"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#F2F5FA"
+textColor="#0E1A36"
+borderColor="#E2E7F0"
+baseRadius="0.75rem"
+font="'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+[theme.sidebar]
+backgroundColor="#0F1E40"
+secondaryBackgroundColor="#1C3160"
+textColor="#D7E3F7"
+primaryColor="#B9D5F5"
+borderColor="#24396B"
